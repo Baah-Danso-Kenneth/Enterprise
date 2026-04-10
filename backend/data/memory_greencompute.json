@@ -1,0 +1,25 @@
+{
+  "user_id": "greencompute",
+  "preferences": {
+    "carbon_threshold": 0.25,
+    "roi_threshold": 0.18,
+    "renewable_weight": 0.4,
+    "currency_preference": "stable_peg",
+    "financing_split": "60/40"
+  },
+  "session_history": [
+    {
+      "timestamp": "2026-04-08T17:43:48.675621",
+      "objective": "Analyze Nigeria vs Togo for data center expansion",
+      "verdict": "REVISE_CALCULATION",
+      "score": 19
+    },
+    {
+      "timestamp": "2026-04-08T20:34:53.996360",
+      "objective": "Analyze Nigeria vs Togo for data center expansion",
+      "verdict": "REVISE_CALCULATION",
+      "score": 19
+    }
+  ],
+  "derived_constraints": []
+}
