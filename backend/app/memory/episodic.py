@@ -96,7 +96,7 @@ class EpisodicMemory(MemoryBase):
         self.data["preferences"].update(new_preferences)
         self._save()
     
-    def add_to_history(self, objective: str, verdict: str, score: float):
+    def add_to_history(self, objective: str, verdict: str, score: float, report: Optional[Dict[str, Any]] = None, attempts: int = 1, conversation_id: str = ""):
         """Record a session"""
         if self.data is None:
             self.data = self._load()
@@ -105,7 +105,10 @@ class EpisodicMemory(MemoryBase):
             "timestamp": datetime.now().isoformat(),
             "objective": objective,
             "verdict": verdict,
-            "score": score
+            "score": score,
+            "attempts": attempts,
+            "conversation_id": conversation_id,
+            "report": report
         })
         
         # Keep last 20 sessions

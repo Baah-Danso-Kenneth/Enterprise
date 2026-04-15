@@ -18,7 +18,6 @@ class MCPToolResult:
     Standardized return envelope for all MCP tools.
     Every tool returns this exact structure
     """
-
     tool_name: str
     status: MCPToolStatus
     content: Dict[str, Any]
