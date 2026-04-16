@@ -118,5 +118,3 @@ class FinancialAnalyzerServer(MCPToolServer):
                 content={"error": str(e)},
                 metadata={"country": country}
         )
-
-
