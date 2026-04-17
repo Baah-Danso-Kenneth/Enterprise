@@ -4,7 +4,7 @@ from abc import ABC, abstractmethod
 from typing import Dict, Any, List, Optional
 from dataclasses import dataclass, field
 from datetime import datetime
-
+from enum import Enum
 from langchain_groq import ChatGroq
 from app.config import config
 
@@ -13,7 +13,7 @@ from app.config import config
 # A2A Protocol Classes
 # ============================================================
 
-class A2ATaskStatus:
+class A2ATaskStatus(Enum):
     SUBMITTED = "submitted"
     WORKING = "working"
     COMPLETED = "completed"
