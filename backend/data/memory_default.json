@@ -1,0 +1,13 @@
+{
+  "user_id": "default",
+  "preferences": {
+    "carbon_threshold": 0.25,
+    "roi_threshold": 0.18,
+    "renewable_weight": 0.4,
+    "currency_preference": "stable_peg",
+    "financing_split": "60/40",
+    "priority": "low_carbon"
+  },
+  "session_history": [],
+  "derived_constraints": []
+}

@@ -1,0 +1,97 @@
+{
+  "user_id": "greencompute",
+  "preferences": {
+    "carbon_threshold": 0.25,
+    "roi_threshold": 0.18,
+    "renewable_weight": 0.4,
+    "currency_preference": "stable_peg",
+    "financing_split": "60/40"
+  },
+  "session_history": [
+    {
+      "timestamp": "2026-04-08T17:43:48.675621",
+      "objective": "Analyze Nigeria vs Togo for data center expansion",
+      "verdict": "REVISE_CALCULATION",
+      "score": 19
+    },
+    {
+      "timestamp": "2026-04-08T20:34:53.996360",
+      "objective": "Analyze Nigeria vs Togo for data center expansion",
+      "verdict": "REVISE_CALCULATION",
+      "score": 19
+    },
+    {
+      "timestamp": "2026-04-10T16:54:03.764202",
+      "objective": "Analyze Nigeria vs Togo for data center expansion",
+      "verdict": "REVISE_CALCULATION",
+      "score": 19
+    },
+    {
+      "timestamp": "2026-04-10T19:28:51.108938",
+      "objective": "Analyze Nigeria vs Togo for data center expansion",
+      "verdict": "REVISE_CALCULATION",
+      "score": 19
+    },
+    {
+      "timestamp": "2026-04-11T12:29:13.979723",
+      "objective": "Analyze Nigeria vs Togo for data center expansion",
+      "verdict": "REVISE_CALCULATION",
+      "score": 19
+    },
+    {
+      "timestamp": "2026-04-11T13:14:43.659420",
+      "objective": "Analyze Nigeria vs Togo for data center expansion",
+      "verdict": "REVISE_CALCULATION",
+      "score": 77
+    },
+    {
+      "timestamp": "2026-04-11T13:56:48.067130",
+      "objective": "Analyze Nigeria vs Togo for data center expansion",
+      "verdict": "REVISE_CALCULATION",
+      "score": 81
+    },
+    {
+      "timestamp": "2026-04-11T14:12:09.407507",
+      "objective": "Analyze NRwanda vs Ghana for data center expansion",
+      "verdict": "REVISE_CALCULATION",
+      "score": 5
+    },
+    {
+      "timestamp": "2026-04-11T14:12:21.338057",
+      "objective": "Analyze Rwanda vs Ghana for data center expansion",
+      "verdict": "REVISE_CALCULATION",
+      "score": 5
+    },
+    {
+      "timestamp": "2026-04-11T14:12:49.991718",
+      "objective": "Analyze Nigeria vs Togo for data center expansion",
+      "verdict": "REVISE_CALCULATION",
+      "score": 5
+    },
+    {
+      "timestamp": "2026-04-11T14:36:36.902951",
+      "objective": "Analyze Nigeria vs Togo for data center expansion",
+      "verdict": "REVISE_CALCULATION",
+      "score": 5
+    },
+    {
+      "timestamp": "2026-04-11T14:39:56.677836",
+      "objective": "Analyze Nigeria vs Togo for data center expansion",
+      "verdict": "PASS",
+      "score": 87
+    },
+    {
+      "timestamp": "2026-04-11T14:41:19.417898",
+      "objective": "Analyze Ghana vs Rwanda for data center expansion",
+      "verdict": "REVISE_CALCULATION",
+      "score": 76
+    },
+    {
+      "timestamp": "2026-04-11T14:52:16.136687",
+      "objective": "Analyze Ghana vs Rwanda for data center expansion",
+      "verdict": "PASS",
+      "score": 87
+    }
+  ],
+  "derived_constraints": []
+}

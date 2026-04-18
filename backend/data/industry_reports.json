@@ -1,0 +1,12 @@
+{
+  "documents": [
+    {
+      "text": "Nigeria Data Center Market 2026: Nigeria is Africa's largest economy...",
+      "metadata": {"source": "Nigeria DC Market Report", "country": "Nigeria"}
+    },
+    {
+      "text": "Togo Renewable Energy 2026: Togo has achieved 50% renewable mix...",
+      "metadata": {"source": "Togo Energy Report", "country": "Togo", "carbon_intensity": 0.18}
+    }
+  ]
+}
